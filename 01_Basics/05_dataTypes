@@ -35,3 +35,7 @@ function greet() {
   return "Hello!";
 }
 console.log(typeof greet); // function
+//+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+//stack(primitives) and heap(non-primitives) memory allocation
+//stack copy while heap copy reference
