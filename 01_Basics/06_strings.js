@@ -50,3 +50,4 @@ console.log(endsWithCom); // true
 
 console.log(url.replace("https", "http")); // http://www.example.com
 console.log(url.includes("example")); // true
+
